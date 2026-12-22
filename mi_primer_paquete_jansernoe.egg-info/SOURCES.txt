@@ -1,0 +1,7 @@
+README.md
+setup.py
+mi_primer_paquete_jansernoe/__init__.py
+mi_primer_paquete_jansernoe.egg-info/PKG-INFO
+mi_primer_paquete_jansernoe.egg-info/SOURCES.txt
+mi_primer_paquete_jansernoe.egg-info/dependency_links.txt
+mi_primer_paquete_jansernoe.egg-info/top_level.txt
